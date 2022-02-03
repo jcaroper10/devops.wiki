@@ -39,7 +39,7 @@ helm install sonarqube -f values.yaml sonarqube/sonarqube -n devsecops
 
 
 
-
+![](https://github.com/jcaroper10/devops/img1.png)
 
 
 
@@ -107,6 +107,11 @@ C:\Windows\System32\drivers\etc
 13.	Luego Ingrese en su navegador a la siguiente url :
 
 https://pub-sonarqube.everisdigital.com
+
+![](https://github.com/jcaroper10/devops/blob/29c27753224514bbcfbdb668d02ccc14a7b6e86d/img1.png)
+
+
+
 
 
  
